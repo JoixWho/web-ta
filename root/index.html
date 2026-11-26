@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f4" />
+  <meta name="description" content="Học tiếng Anh miễn phí, dễ hiểu với từ vựng, hình ảnh minh hoạ và phát âm chuẩn." />
+  <title>Lingua — Học tiếng Anh miễn phí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Lingua trang chủ"><span class="brand-mark">L</span><span>lingua<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Điều hướng"><a href="#home">Trang chủ</a><a href="#levels">Lộ trình</a><a href="#dictionary">Từ điển</a></nav>
+    <a class="header-cta" href="#levels">Chọn bài học <span>→</span></a>
+    <button class="menu-button" id="menuButton" aria-label="Mở menu">☰</button>
+  </header>
+
+  <main>
+    <section class="home-view" id="homeView">
+      <section class="hero" id="home">
+        <div class="hero-copy"><div class="eyebrow"><span></span> HỌC TIẾNG ANH MIỄN PHÍ, THEO CÁCH CỦA BẠN</div><h1>Thêm một từ.<br><em>Mở thêm một cánh cửa.</em></h1><p>Những bài học ngắn, hình ảnh dễ nhớ và cách phát âm rõ ràng giúp bạn dùng tiếng Anh tự tin hơn mỗi ngày.</p><div class="hero-actions"><a class="button-primary" href="#levels">Bắt đầu học <span>→</span></a><span class="no-account"><span>✓</span> Không cần tài khoản</span></div><div class="hero-social"><span class="social-avatars"><i>🌱</i><i>📖</i><i>✦</i></span><span>Học theo nhịp độ của riêng bạn</span></div></div>
+        <div class="hero-visual"><div class="hero-circle circle-back"></div><div class="hero-circle circle-front"></div><span class="hero-leaf leaf-one">✳</span><span class="hero-leaf leaf-two">✦</span><span class="hero-word-card"><small>WORD OF THE DAY</small><b>curiosity</b><i>/ˌkjʊriˈɑːsəti/</i><span>lòng ham hiểu biết</span></span><div class="hero-book">📚</div><div class="hero-sticker">Learn<br><b>something<br>new</b> ✨</div><div class="hero-ground"></div></div>
+      </section>
+
+      <section class="lookup-section" id="dictionary"><div class="lookup-copy"><span class="section-eyebrow">TỪ ĐIỂN ANH — VIỆT</span><h2>Đang tò mò về một từ?</h2><p>Tra nghĩa, nghe phát âm và xem hình minh hoạ từ nguồn mở trên internet.</p></div><form class="lookup-form" id="lookupForm"><label for="lookupInput" class="sr-only">Tìm từ tiếng Anh</label><span class="lookup-icon">⌕</span><input id="lookupInput" type="search" placeholder="Nhập một từ tiếng Anh..." autocomplete="off" maxlength="60" required><button type="submit" id="lookupButton">Tra từ <span>→</span></button></form><div class="lookup-result" id="lookupResult" hidden></div></section>
+
+      <section class="path-section" id="levels"><div class="section-heading"><div><span class="section-eyebrow">LỘ TRÌNH HỌC</span><h2>Chọn điểm bắt đầu</h2><p>Từ những từ đầu tiên đến tiếng Anh thành thạo.</p></div><div class="lesson-count" id="lessonCount">Đang tải bài học…</div></div><div class="level-filters" id="levelFilters" aria-label="Chọn trình độ"></div><p class="curriculum-note">Kho từ mở rộng được xếp theo tần suất sử dụng; cấp độ là lộ trình gợi ý.</p><div class="level-test-card"><div><span class="section-eyebrow">ÔN TẬP THEO CẤP ĐỘ</span><h3 id="levelTestTitle">Kiểm tra từ đã học · A1</h3><p id="levelTestMeta">Hoàn thành bài học để mở bài kiểm tra.</p></div><button class="button-primary" id="startLevelTest" disabled>Làm bài kiểm tra <span>→</span></button></div><label class="lesson-search"><span aria-hidden="true">⌕</span><input id="lessonSearch" type="search" placeholder="Tìm bài học hoặc từ vựng..." autocomplete="off"><span class="sr-only">Tìm bài học hoặc từ vựng</span></label><div class="lesson-grid" id="lessonGrid"></div><p class="empty-lessons" id="emptyLessonState" hidden>Không tìm thấy bài học hoặc từ này ở cấp độ đã chọn.</p><button class="load-more-button" id="loadMoreLessons" hidden>Xem thêm bài học <span>↓</span></button><div class="loading-state" id="loadingState">Đang tải lộ trình học…</div></section>
+
+      <section class="how-section"><div class="how-heading"><span class="section-eyebrow">ĐƠN GIẢN NHƯ VẬY</span><h2>Học theo cách dễ nhớ</h2></div><div class="how-grid"><article><span class="how-icon icon-image">▧</span><b>Nhìn hình, nhớ từ</b><p>Mỗi từ vựng đi kèm hình minh hoạ gần gũi.</p></article><article><span class="how-icon icon-sound">◖))</span><b>Nghe và phát âm</b><p>Nghe giọng đọc tiếng Anh, xem phiên âm IPA.</p></article><article><span class="how-icon icon-small">↗</span><b>Học từng chút</b><p>Mỗi buổi có 10–15 từ, vừa đủ để ghi nhớ.</p></article></div></section>
+    </section>
+
+    <section class="lesson-view" id="lessonView" hidden>
+      <button class="back-link" id="backToHome"><span>←</span> Tất cả bài học</button>
+      <div class="lesson-intro"><div class="lesson-intro-art" id="lessonIntroArt">🐾</div><div class="lesson-intro-copy"><div class="lesson-tags"><span class="tag tag-level" id="lessonLevel">A1 · MỚI BẮT ĐẦU</span><span class="tag tag-duration" id="lessonDuration">◷ 12 phút</span></div><h1 id="lessonTitle">Bài học tiếng Anh</h1><p id="lessonDescription"></p><div class="lesson-info"><span><b id="lessonWordCount">12</b> từ mới</span><span class="info-dot">•</span><span>Hình ảnh, phát âm và ví dụ</span></div><div class="lesson-progress-row"><div class="lesson-progress"><span id="lessonProgressBar"></span></div><small id="lessonProgressText">Chưa hoàn thành</small></div></div><button class="button-primary begin-button" id="beginLesson">Bắt đầu học <span>→</span></button></div>
+      <div class="vocab-heading"><div><span class="section-eyebrow">TỪ VỰNG TRONG BÀI</span><h2>Học qua hình ảnh</h2></div><span class="online-note"><i></i> Tra IPA, nghĩa và ảnh trực tuyến</span></div>
+      <div class="lesson-vocab-grid" id="lessonWords"></div>
+      <div class="lesson-bottom"><span>Chọn một thẻ để học từ đó, hoặc đi lần lượt từ đầu bài.</span><button class="button-primary" id="beginLessonBottom">Học bài này <span>→</span></button></div>
+      <section class="dialogue-exercise" id="dialogueExercise" hidden><div class="dialogue-heading"><span class="section-eyebrow">LUYỆN GIAO TIẾP</span><h2>Hoàn thành đoạn hội thoại</h2><p id="dialogueDescription">Điền từ hoặc cụm từ còn thiếu vào mỗi câu.</p></div><div class="dialogue-lines" id="dialogueLines"></div><div class="dialogue-actions"><button class="button-primary" id="checkDialogue">Kiểm tra đáp án <span>✓</span></button><button class="dialogue-reset" id="resetDialogue">Làm lại</button><span class="dialogue-feedback" id="dialogueFeedback" role="status" aria-live="polite"></span></div></section>
+    </section>
+
+    <section class="quiz-view" id="quizView" hidden>
+      <button class="back-link" id="backFromQuiz"><span>←</span> Quay lại lộ trình</button>
+      <div class="quiz-shell">
+        <div class="quiz-topline"><span class="section-eyebrow" id="quizLevelLabel">KIỂM TRA A1</span><span><b id="quizQuestionCounter">1 / 10</b><i id="quizScoreText">Đúng: 0</i></span></div>
+        <h1>Kiểm tra từ vựng</h1>
+        <p class="quiz-subtitle">Chọn từ tiếng Anh phù hợp với nghĩa đã học.</p>
+        <div class="quiz-progress"><span id="quizProgressFill"></span></div>
+        <div class="quiz-loading" id="quizLoading">Đang chuẩn bị câu hỏi…</div>
+        <div id="quizPlaying" hidden>
+          <div class="quiz-question-card"><div class="quiz-prompt-row"><span id="quizModeLabel">NGHĨA TIẾNG VIỆT</span><button class="audio-button quiz-speak" id="quizSpeak" aria-label="Nghe từ">◖))</button></div><h2 id="quizPrompt"></h2></div>
+          <div class="quiz-options" id="quizOptions"></div>
+          <p class="quiz-feedback" id="quizFeedback" role="status" aria-live="polite"></p>
+          <button class="button-primary quiz-next" id="quizNext" disabled>Chọn một đáp án</button>
+        </div>
+        <div class="quiz-result" id="quizResult" hidden><div class="quiz-result-art" id="quizResultArt">🌱</div><span class="section-eyebrow">HOÀN THÀNH BÀI KIỂM TRA</span><h2 id="quizResultScore">0 / 10</h2><p id="quizResultMessage"></p><div class="quiz-result-actions"><button class="button-primary" id="retakeQuiz">Làm bài khác <span>↻</span></button><button class="dialogue-reset" id="backToLessons">Về lộ trình</button></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">L</span><span>lingua<span class="brand-dot">.</span></span></a><span>Học một chút, tiến một bước.</span><a class="footer-source" href="https://dictionaryapi.dev/" target="_blank" rel="noreferrer">Nguồn trực tuyến · Free Dictionary API & Wikimedia Commons</a><span class="footer-free">Miễn phí · Không cần tài khoản</span></footer>
+
+  <dialog class="study-dialog" id="studyDialog"><form method="dialog"><button class="dialog-close" aria-label="Đóng bài học">×</button></form><div class="study-progress-row"><span id="studyLessonName">Bài học</span><span id="studyStep">1 / 10</span></div><div class="study-progress"><span id="studyProgressBar"></span></div><div class="study-image" id="studyImage"><span class="study-emoji" id="studyEmoji">🐷</span><img id="studyPhoto" alt="" hidden></div><div class="study-word-row"><div><div class="study-word-label">TỪ VỰNG <span id="studyPartOfSpeech"></span></div><h2 id="studyWord">pig</h2></div><button class="audio-button" id="speakWord" aria-label="Nghe phát âm">◖))</button></div><div class="study-pronunciation"><span id="studyIpa">/pɪɡ/</span><span id="onlineBadge" class="online-badge" hidden>Tra từ điển</span></div><p class="study-meaning" id="studyMeaning">con heo</p><div class="dictionary-definition" id="studyDefinition" hidden></div><div class="study-example" id="studyExample">The pig is pink.<span>Con heo có màu hồng.</span></div><div class="image-credit" id="imageCredit" hidden></div><div class="study-controls"><button class="skip-word" id="previousWord">← Trước</button><button class="button-primary next-word" id="nextWord">Từ tiếp theo <span>→</span></button></div><audio id="wordAudio" preload="none"></audio></dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
